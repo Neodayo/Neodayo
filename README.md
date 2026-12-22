@@ -1,4 +1,4 @@
-### Full Stack Developer & Software Engineering  
+# Full Stack Developer & Software Engineering  
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF6EC7&center=true&vCenter=true&width=435&lines=Software+Engineer;Full+Stack+Development;AI+Automation)](https://git.io/typing-svg)
 
