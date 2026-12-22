@@ -1,5 +1,6 @@
-## Hi there 👋
+## Full Stack Developer | AI Automation
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F729F2&width=435&lines=Software+Engineering;AI+Automation;Full+Stack+Development+)](https://git.io/typing-svg)
 <!--
 **Neodayo/Neodayo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
