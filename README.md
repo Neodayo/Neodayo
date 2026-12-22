@@ -22,7 +22,7 @@
 
 ###
 
-I build scalable, user-centric web applications with a focus on UI/UX and clean architecture. I enjoy turning ideas into reliable products, automating repetitive work, and writing code that's easy to maintain and grow. I'm always learning and looking for better ways to solve real problems.
+I build scalable, user-centric web applications with a focus on backend development and clean architecture. I enjoy turning ideas into reliable products, automating repetitive work, and writing code that's easy to maintain and grow. I'm always learning and looking for better ways to solve real problems.
 ###
 
 ###
