@@ -1,8 +1,14 @@
-## Full Stack Developer | AI Automation
+## Full Stack Developer & Software Engineering  
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F729F2&width=435&lines=Software+Engineering;AI+Automation;Full+Stack+Development+)](https://git.io/typing-svg)
 
+###
 
+<div data-importer="profile-views" align="center">
+  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=Neodayo.Neodayo&"  />
+</div>
+
+###
 <h2 data-importer="text" align="left">I code with</h2>
 
 ###
